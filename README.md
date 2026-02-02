@@ -1,5 +1,6 @@
 # RAG-based-AI-chatbot
 This project implements a Retrieval-Augmented Generation (RAG) chatbot that combines document retrieval with a Large Language Model (LLM) to produce accurate, context-aware responses.
+<img width="1670" height="630" alt="image" src="https://github.com/user-attachments/assets/13bcabb1-c026-4a62-a30e-6df7efeccf3c" />
 
 ### 🏗️ Architecture Overview
 The chatbot follows a RAG pipeline, which enhances LLM responses by grounding them in external knowledge.
